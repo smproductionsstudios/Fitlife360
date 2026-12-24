@@ -1,0 +1,6 @@
+{
+  "name": "FITLIFE 360",
+  "description": "Premium fitness, South African nutrition, health tracking, and goal coaching Android app powered by SM PRODUCTIONS STUDIOS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
